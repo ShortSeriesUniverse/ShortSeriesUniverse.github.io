@@ -74,31 +74,35 @@
 
     <p>Stress Knife (“the app”, “the game”) is an arcade knife-throwing game for Android, published on Google Play under the application ID <strong>com.Aveo.StresKnife</strong>. This page explains what data the game handles and how.</p>
 
-    <div class="summary">In short: game progress is stored only on your device. The game has no ads, no analytics and no in-app purchases. The only optional online feature is the global leaderboard, provided through Google Play Games Services.</div>
+    <div class="summary">In short: game progress is stored on your device and optionally backed up to your own Google Play Games account. The game has no third-party advertising or analytics SDKs. Optional online features — leaderboards, achievements and cloud save — are provided by Google Play Games Services; optional purchases are processed by Google Play Billing.</div>
 
     <h3>1. Data stored on your device</h3>
     <p>The game saves your progress locally on your device (in the app's private storage): level stars, apples, unlocked knives, wheels, scenes and boosts, daily/weekly mission progress, season pass progress, settings (sound, language, haptics) and your personal best scores. This data is not sent to us and is removed when you uninstall the app or reset your progress in Settings.</p>
     <p>Your device's own Android backup feature (if enabled in your system settings) may include the game's local save data, managed by Google under your device backup settings.</p>
 
-    <h3>2. Google Play Games Services (optional global leaderboard)</h3>
+    <h3>2. Google Play Games Services (optional leaderboards, achievements and cloud save)</h3>
     <p>The game includes Google Play Games Services. If you choose to sign in with a Google account, Google Play Games may share with the game:</p>
     <ul>
       <li>your Play Games player ID and gamer name;</li>
-      <li>your best score in the Endless mode, which is submitted to the public global leaderboard.</li>
+      <li>your best scores (Endless, Daily, Weekly and Time Attack modes), submitted to the public or friends leaderboards;</li>
+      <li>the achievements you unlock in the game (shown on your Play Games profile);</li>
+      <li>your saved game progress, stored as a snapshot in your own Play Games account so you can continue on another device.</li>
     </ul>
     <p>This information is processed by Google Play Games Services under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. We do not receive your e-mail address or any other Google account data, and we do not store leaderboard data on our own servers. Sign-in is optional: the game is fully playable without it.</p>
 
     <h3>3. Permissions</h3>
-    <p>The app requests the <strong>INTERNET</strong> permission only for Google Play Games Services (sign-in and the global leaderboard). The game does not access your location, contacts, camera, microphone, photos or files.</p>
+    <p>The app requests the <strong>INTERNET</strong> permission only for Google Play Games Services and Google Play Billing, and the <strong>POST_NOTIFICATIONS</strong> permission (Android 13+) for the optional local reminders (daily gift, challenges, streak, live event). Notifications are generated on your device and can be switched off in the game's Settings. The game does not access your location, contacts, camera, microphone, photos or files.</p>
 
     <h3>4. Advertising, analytics and purchases</h3>
-    <p>The game contains no advertising SDKs, no analytics or crash-reporting SDKs and no in-app purchases. We do not collect, sell or share personal data.</p>
+    <p><strong>Advertising:</strong> the game contains no advertising SDKs and shows no third-party ads.</p>
+    <p><strong>Diagnostics:</strong> the game keeps a small usage log (event counters, the last ~150 events and a stack trace if the app crashed) <em>locally on your device only</em>. This log is not sent to us or to any third party; it is deleted with the app or by “Reset progress”.</p>
+    <p><strong>In-app purchases:</strong> optional purchases (apple packs, cosmetic knife trails, remove ads) are processed by Google Play Billing. Google handles payment data; the game only receives the confirmation that a product was purchased. Refunds and payment data are managed by Google Play in your account settings.</p>
 
     <h3>5. Children</h3>
     <p>The game does not knowingly collect personal information from anyone, including children. The optional leaderboard is provided by Google Play Games Services and requires a Google account.</p>
 
     <h3>6. Data deletion</h3>
-    <p>To delete all local game data, uninstall the app or use “Reset progress” in the game's Settings. Leaderboard scores are managed by Google Play Games Services; you can manage or delete your Play Games profile data in your Google account settings.</p>
+    <p>To delete all local game data (including the local diagnostics log), uninstall the app or use “Reset progress” in the game's Settings. Leaderboard scores, achievements and cloud save snapshots are managed by Google Play Games Services; you can manage or delete your Play Games profile data in your Google account settings. Purchases are managed by Google Play.</p>
 
     <h3>7. Changes to this policy</h3>
     <p>If the game changes in a way that affects this policy, we will update this page and the “Last updated” date above. The current version of this policy is always available at this URL.</p>
@@ -114,31 +118,35 @@
 
     <p>Stress Knife („aplicația”, „jocul”) este un joc arcade de aruncat cuțite pentru Android, publicat pe Google Play cu ID-ul aplicației <strong>com.Aveo.StresKnife</strong>. Această pagină explică ce date prelucrează jocul și cum.</p>
 
-    <div class="summary">Pe scurt: progresul jocului este salvat doar pe dispozitivul tău. Jocul nu are reclame, analytics sau cumpărături în aplicație. Singura funcție online opțională este clasamentul global, oferit prin Google Play Games Services.</div>
+    <div class="summary">Pe scurt: progresul jocului este salvat pe dispozitivul tău și, opțional, în contul tău Google Play Games. Jocul nu are SDK-uri de publicitate sau analytics ale unor terți. Funcțiile online opționale — clasamente, realizări și salvare în cloud — sunt oferite de Google Play Games Services; cumpărăturile opționale sunt procesate de Google Play Billing.</div>
 
     <h3>1. Date salvate pe dispozitivul tău</h3>
     <p>Jocul salvează progresul local pe dispozitivul tău (în spațiul privat al aplicației): stelele nivelurilor, merele, cuțitele, roțile, scenele și boost-urile deblocate, progresul misiunilor zilnice/săptămânale, progresul sezonului, setările (sunet, limbă, vibrații) și recordurile personale. Aceste date nu ne sunt trimise și se șterg la dezinstalarea aplicației sau la „Reset progress” din Setări.</p>
     <p>Funcția de backup a sistemului Android (dacă este activată în setările telefonului) poate include datele locale ale jocului, fiind gestionată de Google conform setărilor tale de backup.</p>
 
-    <h3>2. Google Play Games Services (clasamentul global, opțional)</h3>
+    <h3>2. Google Play Games Services (clasamente, realizări și salvare în cloud, opționale)</h3>
     <p>Jocul include Google Play Games Services. Dacă alegi să te autentifici cu un cont Google, Google Play Games poate transmite jocului:</p>
     <ul>
       <li>ID-ul tău de jucător Play Games și numele de gamer;</li>
-      <li>cel mai bun scor al tău din modul Infinit (Endless), trimis în clasamentul global public.</li>
+      <li>cele mai bune scoruri ale tale (modurile Infinit, Zilnic, Săptămânal și Time Attack), trimise în clasamentele publice sau ale prietenilor;</li>
+      <li>realizările pe care le deblochezi în joc (afișate în profilul tău Play Games);</li>
+      <li>progresul salvat, păstrat ca snapshot în propriul cont Play Games ca să poți continua pe alt dispozitiv.</li>
     </ul>
     <p>Aceste informații sunt prelucrate de Google Play Games Services conform <a href="https://policies.google.com/privacy" rel="noopener">Politicii de confidențialitate Google</a>. Noi nu primim adresa ta de e-mail sau alte date ale contului Google și nu stocăm datele clasamentului pe servere proprii. Autentificarea este opțională: jocul se poate juca complet și fără ea.</p>
 
     <h3>3. Permisiuni</h3>
-    <p>Aplicația solicită permisiunea <strong>INTERNET</strong> doar pentru Google Play Games Services (autentificare și clasamentul global). Jocul nu accesează locația, contactele, camera, microfonul, pozele sau fișierele tale.</p>
+    <p>Aplicația solicită permisiunea <strong>INTERNET</strong> doar pentru Google Play Games Services și Google Play Billing, și permisiunea <strong>POST_NOTIFICATIONS</strong> (Android 13+) pentru mementourile locale opționale (cadoul zilnic, provocări, serie, eveniment). Notificările sunt generate pe dispozitivul tău și pot fi oprite din Setările jocului. Jocul nu accesează locația, contactele, camera, microfonul, pozele sau fișierele tale.</p>
 
     <h3>4. Reclame, analytics și cumpărături</h3>
-    <p>Jocul nu conține SDK-uri de publicitate, SDK-uri de analytics sau raportare de erori și nici cumpărături în aplicație. Nu colectăm, nu vindem și nu partajăm date personale.</p>
+    <p><strong>Reclame:</strong> jocul nu conține SDK-uri de publicitate și nu afișează reclame ale unor terți.</p>
+    <p><strong>Diagnostic:</strong> jocul păstrează un jurnal mic de utilizare (contoare de evenimente, ultimele ~150 de evenimente și un stack trace dacă aplicația a crăpat) <em>doar local pe dispozitivul tău</em>. Acest jurnal nu ne este trimis nouă sau unor terți și se șterge odată cu aplicația sau prin „Reset progress”.</p>
+    <p><strong>Cumpărături în aplicație:</strong> cumpărăturile opționale (pachete de mere, urme cosmetice pentru cuțite, fără reclame) sunt procesate de Google Play Billing. Google gestionează datele de plată; jocul primește doar confirmarea că produsul a fost cumpărat. Rambursările și datele de plată se gestionează prin Google Play, din contul tău.</p>
 
     <h3>5. Copii</h3>
     <p>Jocul nu colectează cu bună știință informații personale de la nimeni, inclusiv de la copii. Clasamentul opțional este oferit de Google Play Games Services și necesită un cont Google.</p>
 
     <h3>6. Ștergerea datelor</h3>
-    <p>Pentru a șterge toate datele locale, dezinstalează aplicația sau folosește „Reset progress” din Setările jocului. Scorurile din clasament sunt gestionate de Google Play Games Services; îți poți gestiona sau șterge datele profilului Play Games din setările contului Google.</p>
+    <p>Pentru a șterge toate datele locale (inclusiv jurnalul local de diagnostic), dezinstalează aplicația sau folosește „Reset progress” din Setările jocului. Scorurile, realizările și snapshot-urile din cloud sunt gestionate de Google Play Games Services; îți poți gestiona sau șterge datele profilului Play Games din setările contului Google. Cumpărăturile sunt gestionate de Google Play.</p>
 
     <h3>7. Modificări ale acestei politici</h3>
     <p>Dacă jocul se schimbă într-un mod care afectează această politică, vom actualiza această pagină și data „Ultima actualizare” de mai sus. Versiunea curentă a acestei politici este mereu disponibilă la acest URL.</p>
