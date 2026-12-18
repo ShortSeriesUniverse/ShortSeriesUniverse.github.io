@@ -74,7 +74,7 @@
 
     <p>Stress Knife (“the app”, “the game”) is an arcade knife-throwing game for Android, published on Google Play under the application ID <strong>com.Aveo.StresKnife</strong>. This page explains what data the game handles and how.</p>
 
-    <div class="summary">In short: game progress is stored on your device and optionally backed up to your own Google Play Games account. The game has no third-party advertising or analytics SDKs. Optional online leadership features — the anonymous Tournament (world leaderboard, timed challenges) — are stored on our own small server; Play Games leaderboards, achievements and cloud save are provided by Google Play Games Services; optional purchases are processed by Google Play Billing.</div>
+    <div class="summary">In short: game progress is stored on your device and optionally backed up to your own Google Play Games account. The game has no third-party advertising or analytics SDKs. Optional online leadership features — the anonymous Tournament (world / country leaderboards, timed challenges) — are stored on our own small server; Play Games leaderboards, achievements and cloud save are provided by Google Play Games Services; optional purchases are processed by Google Play Billing.</div>
 
     <h3>1. Data stored on your device</h3>
     <p>The game saves your progress locally on your device (in the app's private storage): level stars, apples, unlocked knives, wheels, scenes and boosts, daily/weekly mission progress, season pass progress, settings (sound, language, haptics, accessibility and notifications) and your personal best scores. This data is not sent to us and is removed when you uninstall the app or reset your progress in Settings.</p>
@@ -91,10 +91,11 @@
     <p>This information is processed by Google Play Games Services under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. We do not receive your e-mail address or any other Google account data, and we do not store leaderboard data on our own servers. Sign-in is optional: the game is fully playable without it.</p>
 
     <h3>3. Online Tournament (anonymous leaderboards and timed challenges)</h3>
-    <p>To show the world leaderboard and to run timed challenges between players, the game creates an <strong>anonymous profile</strong> on our own server (Cloudflare Workers + D1) when you first open the Tournament or Challenges screen. No e-mail, Google account, phone number or location is required or stored: we do not collect, derive or store your location or country (no IP geolocation). The server stores only:</p>
+    <p>To show world and country leaderboards and to run timed challenges between players, the game creates an <strong>anonymous profile</strong> on our own server (Cloudflare Workers + D1) when you first open the Tournament or Challenges screen. No e-mail, Google account, phone number or precise location is required or stored. The server stores only:</p>
     <ul>
       <li>a random profile identifier and an access token (stored hashed on the server);</li>
       <li>the display nickname you choose (2–16 characters, editable; a random <em>Player####</em> name is generated if you do not pick one);</li>
+      <li>your approximate country, derived on the server from the IP address of the request (2-letter country code only; the IP address itself is not stored);</li>
       <li>your best scores per game mode / day / week, and the scores, attempts and deadlines of the challenges you create or join;</li>
       <li>a locale code (e.g. <em>ro</em>) for the UI language.</li>
     </ul>
@@ -128,7 +129,7 @@
 
     <p>Stress Knife („aplicația”, „jocul”) este un joc arcade de aruncat cuțite pentru Android, publicat pe Google Play cu ID-ul aplicației <strong>com.Aveo.StresKnife</strong>. Această pagină explică ce date prelucrează jocul și cum.</p>
 
-    <div class="summary">Pe scurt: progresul jocului este salvat pe dispozitivul tău și, opțional, în contul tău Google Play Games. Jocul nu are SDK-uri de publicitate sau analytics ale unor terți. Funcțiile online opționale de competitivitate — Turneul anonim (clasament global, provocări cu timp limitat) — sunt stocate pe propriul nostru server mic; clasamentele, realizările și salvarea în cloud Play Games sunt oferite de Google Play Games Services; cumpărăturile opționale sunt procesate de Google Play Billing.</div>
+    <div class="summary">Pe scurt: progresul jocului este salvat pe dispozitivul tău și, opțional, în contul tău Google Play Games. Jocul nu are SDK-uri de publicitate sau analytics ale unor terți. Funcțiile online opționale de competitivitate — Turneul anonim (clasamente globale / pe țară, provocări cu timp limitat) — sunt stocate pe propriul nostru server mic; clasamentele, realizările și salvarea în cloud Play Games sunt oferite de Google Play Games Services; cumpărăturile opționale sunt procesate de Google Play Billing.</div>
 
     <h3>1. Date salvate pe dispozitivul tău</h3>
     <p>Jocul salvează progresul local pe dispozitivul tău (în spațiul privat al aplicației): stelele nivelurilor, merele, cuțitele, roțile, scenele și boost-urile deblocate, progresul misiunilor zilnice/săptămânale, progresul sezonului, setările (sunet, limbă, vibrații, accesibilitate și notificări) și recordurile personale. Aceste date nu ne sunt trimise și se șterg la dezinstalarea aplicației sau la „Reset progress” din Setări.</p>
@@ -145,10 +146,11 @@
     <p>Aceste informații sunt prelucrate de Google Play Games Services conform <a href="https://policies.google.com/privacy" rel="noopener">Politicii de confidențialitate Google</a>. Noi nu primim adresa ta de e-mail sau alte date ale contului Google și nu stocăm datele clasamentului pe servere proprii. Autentificarea este opțională: jocul se poate juca complet și fără ea.</p>
 
     <h3>3. Turneul online (clasamente anonime și provocări cu timp limitat)</h3>
-    <p>Pentru clasamentul global și pentru provocările cu timp limitat dintre jucători, jocul creează un <strong>profil anonim</strong> pe propriul nostru server (Cloudflare Workers + D1) când deschizi prima dată ecranul Turneu sau Provocări. Nu sunt necesare și nu sunt stocate e-mail, cont Google, număr de telefon sau locația: nu colectăm, nu deducem și nu stocăm locația sau țara ta (fără geolocalizare IP). Serverul păstrează doar:</p>
+    <p>Pentru clasamentele globale și pe țară și pentru provocările cu timp limitat dintre jucători, jocul creează un <strong>profil anonim</strong> pe propriul nostru server (Cloudflare Workers + D1) când deschizi prima dată ecranul Turneu sau Provocări. Nu sunt necesare și nu sunt stocate e-mail, cont Google, număr de telefon sau locație precisă. Serverul păstrează doar:</p>
     <ul>
       <li>un identificator aleator de profil și un token de acces (stocat hash-uit pe server);</li>
       <li>numele afișat pe care îl alegi (2–16 caractere, editabil; se generează automat un nume <em>Player####</em> dacă nu alegi unul);</li>
+      <li>țara aproximativă, dedusă pe server din adresa IP a cererii (doar codul de țară din 2 litere; adresa IP în sine nu este stocată);</li>
       <li>cele mai bune scoruri ale tale pe mod / zi / săptămână și scorurile, încercările și termenele provocărilor pe care le creezi sau la care participi;</li>
       <li>un cod de limbă (ex. <em>ro</em>) pentru interfață.</li>
     </ul>
