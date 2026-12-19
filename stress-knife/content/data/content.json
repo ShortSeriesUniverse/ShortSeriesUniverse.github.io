@@ -1,0 +1,3765 @@
+{
+ "shop": {
+  "knives": {
+   "names": [
+    "Woody",
+    "Butter Knife",
+    "Lightsaber",
+    "Gladius",
+    "Rapier",
+    "Cutlass",
+    "Broadsword",
+    "Falchion",
+    "Katana",
+    "Scimitar",
+    "Sabre",
+    "Dao",
+    "Estoc",
+    "Kris",
+    "Machete",
+    "Claymore",
+    "Flambard",
+    "Excalibur",
+    "Timber Cleaver",
+    "The Big Cheese",
+    "Melon Carver",
+    "Scrap Shiv",
+    "Night Fang",
+    "Tidebreaker",
+    "Big Top Ripper",
+    "Miller's Sickle",
+    "Clockwork Fang",
+    "Ember Cleaver",
+    "Frostbite",
+    "Starreaver",
+    "Obsidian Fang",
+    "Glacier Shard",
+    "Golden Cleaver",
+    "Runic Blade",
+    "Chef's Knife",
+    "Pine Carver",
+    "Emmental Slicer",
+    "Citrus Zester",
+    "Scrap Hook",
+    "Moonlit Dagger",
+    "Harbor Harpoon",
+    "Ringmaster's Sabre",
+    "Harvest Sickle",
+    "Cog Blade",
+    "Molten Edge",
+    "Icicle Shiv",
+    "Comet Lancet"
+   ],
+   "prices": [
+    0,
+    150,
+    150,
+    150,
+    150,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    600,
+    300,
+    600,
+    300,
+    150,
+    150,
+    150,
+    150,
+    300,
+    300,
+    300,
+    600,
+    300,
+    600,
+    600,
+    300,
+    600
+   ],
+   "rarities": [
+    "common",
+    "common",
+    "common",
+    "common",
+    "common",
+    "rare",
+    "rare",
+    "rare",
+    "rare",
+    "rare",
+    "rare",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "rare",
+    "epic",
+    "rare",
+    "common",
+    "common",
+    "common",
+    "common",
+    "rare",
+    "rare",
+    "rare",
+    "epic",
+    "rare",
+    "epic",
+    "epic",
+    "rare",
+    "epic"
+   ],
+   "names_ro": [
+    "Woody",
+    "Butter Knife",
+    "Lightsaber",
+    "Gladius",
+    "Rapier",
+    "Cutlass",
+    "Broadsword",
+    "Falchion",
+    "Katana",
+    "Scimitar",
+    "Sabre",
+    "Dao",
+    "Estoc",
+    "Kris",
+    "Machete",
+    "Claymore",
+    "Flambard",
+    "Excalibur",
+    "Secureleanul Pădurii",
+    "Marele Cașcaval",
+    "Cioplitorul de Pepeni",
+    "Pumnalul de Fier",
+    "Colțul Nopții",
+    "Spărgătorul de Valuri",
+    "Lama Circului",
+    "Secera Morarului",
+    "Colțul Ceasornicului",
+    "Tăișul Jăratic",
+    "Mușcătura Gheții",
+    "Răpitorul de Stele",
+    "Colțul de Obsidian",
+    "Așchia de Gheață",
+    "Satârul de Aur",
+    "Lama Runică",
+    "Cuțitul Bucătarului",
+    "Ciopleitorul de Pin",
+    "Feliatorul Emmental",
+    "Razătoarea de Citrice",
+    "Cârligul de Fier",
+    "Pumnalul Sub Lună",
+    "Harponul Portului",
+    "Sabia Maestrului de Circ",
+    "Secera Recoltei",
+    "Lama Dințată",
+    "Tăișul Topit",
+    "Pumnalul de Gheață",
+    "Lanceta Cometei"
+   ]
+  },
+  "wheels": {
+   "names": [
+    "Wood Wheel",
+    "Ball Wheel",
+    "Cheese Wheel",
+    "Pizza Wheel",
+    "Watermelon Wheel",
+    "Tire",
+    "Shield",
+    "Compass",
+    "Disk",
+    "Pie",
+    "Donut",
+    "Saw",
+    "Gouda Wheel",
+    "Blue Cheese",
+    "Smoked Cheese",
+    "Birch Wheel",
+    "Cedar Wheel",
+    "Orange Wheel",
+    "Lemon Wheel",
+    "Chocolate Donut",
+    "Blueberry Pie",
+    "Rusty Tire",
+    "Steel Shield",
+    "Spare Tire",
+    "Bullseye",
+    "Lifebuoy",
+    "Log Wheel",
+    "Emmental Wheel",
+    "Pepperoni Pizza",
+    "Melon Wheel",
+    "Chrome Wheel",
+    "Wooden Shield",
+    "Toolbox Lid",
+    "Rusty Saw",
+    "Red Wax Gouda",
+    "Blue Vein",
+    "Amber Cheese",
+    "Silver Birch",
+    "Red Cedar",
+    "Chocolate Glaze",
+    "Rusty Hubcap",
+    "Barrel Wheel",
+    "Rope Wheel",
+    "Rusty Anchor",
+    "Prize Wheel",
+    "Candy Wheel",
+    "Big Top Wheel",
+    "Millstone Wheel",
+    "Hay Bale Wheel",
+    "Cracked Millstone",
+    "Cogwheel",
+    "Pocket Watch",
+    "Great Gearworks",
+    "Coal Wheel",
+    "Molten Wheel",
+    "White-Hot Anvil",
+    "Snowflake Wheel",
+    "Frozen Lake Wheel",
+    "Ice Crystal",
+    "Star Chart",
+    "Moon Dial",
+    "Grand Astrolabe",
+    "Sunflower Wheel",
+    "Honeycomb Wheel",
+    "Gemstone Wheel",
+    "Tennis Wheel",
+    "Brass Compass",
+    "Cherry Pie",
+    "Strawberry Donut",
+    "Fresh Orange",
+    "Lemon Slice",
+    "Blueberry Tart",
+    "Knight's Shield"
+   ],
+   "prices": [
+    0,
+    150,
+    150,
+    150,
+    300,
+    300,
+    300,
+    300,
+    600,
+    600,
+    600,
+    600,
+    150,
+    300,
+    300,
+    150,
+    150,
+    150,
+    150,
+    300,
+    300,
+    300,
+    600,
+    300,
+    300,
+    300,
+    150,
+    150,
+    150,
+    300,
+    300,
+    300,
+    600,
+    600,
+    150,
+    300,
+    300,
+    150,
+    150,
+    300,
+    300,
+    150,
+    300,
+    600,
+    150,
+    300,
+    600,
+    150,
+    300,
+    600,
+    150,
+    300,
+    600,
+    150,
+    300,
+    600,
+    150,
+    300,
+    600,
+    150,
+    300,
+    600,
+    150,
+    300,
+    600,
+    150,
+    300,
+    600,
+    600,
+    150,
+    150,
+    300,
+    600
+   ],
+   "rarities": [
+    "common",
+    "common",
+    "common",
+    "common",
+    "rare",
+    "rare",
+    "rare",
+    "rare",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "common",
+    "rare",
+    "rare",
+    "common",
+    "common",
+    "common",
+    "common",
+    "rare",
+    "rare",
+    "rare",
+    "epic",
+    "rare",
+    "rare",
+    "rare",
+    "common",
+    "common",
+    "common",
+    "rare",
+    "rare",
+    "rare",
+    "epic",
+    "epic",
+    "common",
+    "rare",
+    "rare",
+    "common",
+    "common",
+    "rare",
+    "rare",
+    "common",
+    "rare",
+    "epic",
+    "common",
+    "rare",
+    "epic",
+    "common",
+    "rare",
+    "epic",
+    "common",
+    "rare",
+    "epic",
+    "common",
+    "rare",
+    "epic",
+    "common",
+    "rare",
+    "epic",
+    "common",
+    "rare",
+    "epic",
+    "common",
+    "rare",
+    "epic",
+    "common",
+    "rare",
+    "epic",
+    "epic",
+    "common",
+    "common",
+    "rare",
+    "epic"
+   ]
+  },
+  "scenes": {
+   "names": [
+    "Forest Clearing",
+    "Sunny Path",
+    "Campsite",
+    "Orchard",
+    "Fruit Stall",
+    "Sawmill",
+    "Bakery",
+    "Dairy Farm",
+    "Cheese Market",
+    "Cheese Cellar",
+    "Carnival Workshop",
+    "Junkyard",
+    "Garage",
+    "Moonlit Temple",
+    "Moon Bats",
+    "Castle Lake",
+    "Silent Snow",
+    "Wolf Moon"
+   ],
+   "prices": [
+    0,
+    150,
+    150,
+    150,
+    150,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600
+   ],
+   "rarities": [
+    "common",
+    "common",
+    "common",
+    "common",
+    "common",
+    "rare",
+    "rare",
+    "rare",
+    "rare",
+    "rare",
+    "rare",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic",
+    "epic"
+   ],
+   "bgs": [
+    "forest_clearing",
+    "forest_path",
+    "forest_campsite",
+    "orchard",
+    "fruit_stall",
+    "sawmill_yard",
+    "bakery_interior",
+    "dairy_farm",
+    "cheese_market",
+    "cheese_cellar",
+    "carnival_workshop",
+    "junkyard",
+    "garage",
+    "night_temple",
+    "night_moonbats",
+    "night_lake",
+    "night_snow",
+    "night_wolfmoon"
+   ]
+  }
+ },
+ "powerups": {
+  "slow": {
+   "price": 30
+  },
+  "magnet": {
+   "price": 40
+  },
+  "shield": {
+   "price": 50
+  },
+  "second": {
+   "price": 60
+  },
+  "freeze": {
+   "price": 45
+  }
+ },
+ "weekly_chest": {
+  "apples": 150,
+  "pu_kind": "magnet",
+  "pu_amount": 2
+ },
+ "economy": {
+  "apple_value": 1,
+  "golden_value": 5,
+  "level_bonus_base": 5,
+  "level_bonus_per_star": 5,
+  "chapter_bonus": 50,
+  "endless_milestone_every": 10,
+  "endless_milestone_reward": 5,
+  "daily_base": 15,
+  "daily_per_wave": 3,
+  "second_chance_apples": 50,
+  "daily_gifts": [
+   10,
+   15,
+   20,
+   25,
+   30,
+   40,
+   60
+  ],
+  "daily_all_bonus": 20,
+  "welcome_back_apples": 15,
+  "onboarding_bonus": 10,
+  "mastery_reward": 400,
+  "boss_rush_reward": 100
+ },
+ "tutorial": {
+  "wheel": 0,
+  "speed": 34,
+  "knives": 4,
+  "apples": 2,
+  "golden": 0,
+  "bg": 0
+ },
+ "daily": {
+  "waves": 6
+ },
+ "chapters": [
+  {
+   "id": "forest",
+   "act": 0,
+   "name_en": "The Forest",
+   "name_ro": "Pădurea",
+   "unlock_stars": 0,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "forest_clearing",
+    "forest_path",
+    "forest_campsite",
+    "forest_clearing_b",
+    "sawmill_yard"
+   ],
+   "wheel_pool": [
+    0,
+    26,
+    15,
+    37,
+    16,
+    38,
+    11,
+    33
+   ]
+  },
+  {
+   "id": "bakery",
+   "act": 0,
+   "name_en": "Bakery",
+   "name_ro": "Brutăria",
+   "unlock_stars": 20,
+   "fallback_bg": 8,
+   "bg_pool": [
+    "bakery_interior",
+    "dairy_farm",
+    "cheese_market",
+    "cheese_cellar"
+   ],
+   "wheel_pool": [
+    3,
+    28,
+    9,
+    20,
+    10,
+    2,
+    27,
+    12,
+    34,
+    13,
+    35,
+    14,
+    36
+   ]
+  },
+  {
+   "id": "fruit",
+   "act": 0,
+   "name_en": "Fruit Stand",
+   "name_ro": "Tarabă de fructe",
+   "unlock_stars": 40,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "orchard",
+    "fruit_stall",
+    "carnival_workshop"
+   ],
+   "wheel_pool": [
+    4,
+    29,
+    17,
+    18,
+    1,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "scrapyard",
+   "act": 0,
+   "name_en": "Scrapyard",
+   "name_ro": "Curtea cu fiare",
+   "unlock_stars": 60,
+   "fallback_bg": 15,
+   "bg_pool": [
+    "junkyard",
+    "garage",
+    "junkyard_c",
+    "garage_b",
+    "junkyard_b"
+   ],
+   "wheel_pool": [
+    5,
+    21,
+    23,
+    30,
+    8,
+    32,
+    40
+   ]
+  },
+  {
+   "id": "night",
+   "act": 1,
+   "name_en": "Night Shift",
+   "name_ro": "Tura de noapte",
+   "unlock_stars": 80,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "night_castle",
+    "night_village",
+    "night_moonbats",
+    "night_wolfmoon",
+    "night_arena"
+   ],
+   "wheel_pool": [
+    7,
+    6,
+    22,
+    31
+   ]
+  },
+  {
+   "id": "harbor",
+   "act": 1,
+   "name_en": "Harbor",
+   "name_ro": "Portul",
+   "unlock_stars": 100,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "harbor_dock",
+    "harbor_quay",
+    "harbor_market",
+    "harbor_lighthouse",
+    "harbor_harbormaster"
+   ],
+   "wheel_pool": [
+    41,
+    42,
+    43,
+    5,
+    25,
+    23,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "carnival",
+   "act": 1,
+   "name_en": "Carnival",
+   "name_ro": "Circul",
+   "unlock_stars": 120,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "carnival_gate",
+    "carnival_tent",
+    "carnival_ferris",
+    "carnival_midway",
+    "carnival_bigtop"
+   ],
+   "wheel_pool": [
+    44,
+    45,
+    1,
+    24,
+    10,
+    19,
+    39,
+    9,
+    20,
+    46
+   ]
+  },
+  {
+   "id": "mill",
+   "act": 1,
+   "name_en": "The Mill",
+   "name_ro": "Moara",
+   "unlock_stars": 140,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "mill_valley",
+    "mill_pond",
+    "mill_wheat",
+    "mill_loft",
+    "mill_granary"
+   ],
+   "wheel_pool": [
+    47,
+    48,
+    0,
+    26,
+    15,
+    37,
+    16,
+    38,
+    11,
+    8,
+    49
+   ]
+  },
+  {
+   "id": "clockwork",
+   "act": 2,
+   "name_en": "Clockwork Castle",
+   "name_ro": "Castelul Ceasornic",
+   "unlock_stars": 160,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "clockwork_gate",
+    "clockwork_hall",
+    "clockwork_gearworks",
+    "clockwork_pendulum",
+    "clockwork_spire"
+   ],
+   "wheel_pool": [
+    50,
+    51,
+    7,
+    8,
+    30,
+    6,
+    32,
+    22,
+    24,
+    52
+   ]
+  },
+  {
+   "id": "forge",
+   "act": 2,
+   "name_en": "The Forge",
+   "name_ro": "Fierăria",
+   "unlock_stars": 180,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "forge_gate",
+    "forge_anvil",
+    "forge_bellows",
+    "forge_molten",
+    "forge_great_forge"
+   ],
+   "wheel_pool": [
+    53,
+    54,
+    5,
+    21,
+    30,
+    33,
+    8,
+    32,
+    22,
+    40,
+    55
+   ]
+  },
+  {
+   "id": "frost",
+   "act": 2,
+   "name_en": "Frozen Grotto",
+   "name_ro": "Grota de Gheață",
+   "unlock_stars": 200,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "ice_glacier",
+    "ice_lake",
+    "ice_cave",
+    "ice_aurora",
+    "ice_palace"
+   ],
+   "wheel_pool": [
+    56,
+    57,
+    6,
+    23,
+    25,
+    22,
+    24,
+    1,
+    58
+   ]
+  },
+  {
+   "id": "observatory",
+   "act": 2,
+   "name_en": "The Observatory",
+   "name_ro": "Observatorul",
+   "unlock_stars": 220,
+   "fallback_bg": 0,
+   "bg_pool": [
+    "observatory_hill",
+    "observatory_library",
+    "observatory_dome",
+    "observatory_orrery",
+    "observatory_zenith"
+   ],
+   "wheel_pool": [
+    59,
+    60,
+    7,
+    8,
+    30,
+    1,
+    24,
+    6,
+    22,
+    61
+   ]
+  }
+ ],
+ "content_version": 8,
+ "bosses": {
+  "themes": [
+   "timber",
+   "cheese",
+   "melon",
+   "scrap",
+   "night",
+   "anchor",
+   "ringmaster",
+   "miller",
+   "clockwork",
+   "forge",
+   "ice",
+   "observatory"
+  ],
+  "wheels": [
+   33,
+   27,
+   29,
+   30,
+   31,
+   43,
+   46,
+   49,
+   52,
+   55,
+   58,
+   61
+  ],
+  "knives": [
+   11,
+   11,
+   11,
+   11,
+   14,
+   14,
+   14,
+   14,
+   16,
+   16,
+   16,
+   16
+  ],
+  "knife_ids": {
+   "timber": 18,
+   "cheese": 19,
+   "melon": 20,
+   "scrap": 21,
+   "night": 22,
+   "anchor": 23,
+   "ringmaster": 24,
+   "miller": 25,
+   "clockwork": 26,
+   "forge": 27,
+   "ice": 28,
+   "observatory": 29
+  }
+ },
+ "wheel_bgs": {
+  "0": [
+   "forest_clearing",
+   "forest_path",
+   "sawmill_yard",
+   "sawmill_yard_b",
+   "forest_campsite",
+   "forest_clearing_b",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary"
+  ],
+  "1": [
+   "carnival_workshop",
+   "orchard",
+   "fruit_stall",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop",
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith"
+  ],
+  "2": [
+   "dairy_farm",
+   "cheese_cellar",
+   "cheese_market",
+   "bakery_interior"
+  ],
+  "3": [
+   "bakery_interior",
+   "cheese_market",
+   "dairy_farm",
+   "cheese_cellar"
+  ],
+  "4": [
+   "orchard",
+   "fruit_stall",
+   "carnival_workshop"
+  ],
+  "5": [
+   "junkyard",
+   "junkyard_b",
+   "junkyard_c",
+   "garage",
+   "garage_b",
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge"
+  ],
+  "6": [
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire",
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith",
+   "night_castle",
+   "night_village",
+   "night_moonbats",
+   "night_wolfmoon",
+   "night_arena"
+  ],
+  "7": [
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith",
+   "night_castle",
+   "night_village",
+   "night_moonbats",
+   "night_wolfmoon",
+   "night_arena"
+  ],
+  "8": [
+   "garage",
+   "garage_b",
+   "junkyard_c",
+   "junkyard",
+   "junkyard_b",
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary",
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith"
+  ],
+  "9": [
+   "bakery_interior",
+   "orchard",
+   "dairy_farm",
+   "cheese_market",
+   "cheese_cellar",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "10": [
+   "bakery_interior",
+   "cheese_market",
+   "dairy_farm",
+   "cheese_cellar",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "11": [
+   "sawmill_yard",
+   "sawmill_yard_b",
+   "sawmill_yard_c",
+   "forest_clearing",
+   "forest_path",
+   "forest_campsite",
+   "forest_clearing_b",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge"
+  ],
+  "12": [
+   "cheese_cellar",
+   "dairy_farm",
+   "cheese_market",
+   "bakery_interior"
+  ],
+  "13": [
+   "cheese_cellar",
+   "cheese_market",
+   "dairy_farm",
+   "bakery_interior"
+  ],
+  "14": [
+   "cheese_cellar",
+   "cheese_market",
+   "dairy_farm",
+   "bakery_interior"
+  ],
+  "15": [
+   "forest_clearing",
+   "forest_path",
+   "forest_campsite",
+   "forest_clearing_b",
+   "sawmill_yard",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary"
+  ],
+  "16": [
+   "forest_clearing",
+   "forest_path",
+   "forest_campsite",
+   "forest_clearing_c",
+   "forest_clearing_b",
+   "sawmill_yard",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary"
+  ],
+  "17": [
+   "orchard",
+   "fruit_stall",
+   "carnival_workshop"
+  ],
+  "18": [
+   "orchard",
+   "fruit_stall",
+   "carnival_workshop"
+  ],
+  "19": [
+   "bakery_interior",
+   "cheese_market",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "20": [
+   "bakery_interior",
+   "orchard",
+   "dairy_farm",
+   "cheese_market",
+   "cheese_cellar",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "21": [
+   "junkyard",
+   "junkyard_b",
+   "junkyard_c",
+   "garage",
+   "garage_b",
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge"
+  ],
+  "22": [
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster",
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge",
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith",
+   "night_castle",
+   "night_village",
+   "night_moonbats",
+   "night_wolfmoon",
+   "night_arena"
+  ],
+  "23": [
+   "junkyard",
+   "junkyard_b",
+   "junkyard_c",
+   "garage",
+   "garage_b",
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster",
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace"
+  ],
+  "24": [
+   "carnival_workshop",
+   "orchard",
+   "fruit_stall",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop",
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire",
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith"
+  ],
+  "25": [
+   "carnival_workshop",
+   "orchard",
+   "fruit_stall",
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop",
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith"
+  ],
+  "26": [
+   "forest_clearing",
+   "forest_path",
+   "forest_campsite",
+   "sawmill_yard",
+   "sawmill_yard_c",
+   "forest_clearing_b",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary"
+  ],
+  "27": [
+   "dairy_farm",
+   "cheese_cellar",
+   "cheese_market",
+   "bakery_interior"
+  ],
+  "28": [
+   "bakery_interior",
+   "cheese_market",
+   "dairy_farm",
+   "cheese_cellar"
+  ],
+  "29": [
+   "orchard",
+   "fruit_stall",
+   "carnival_workshop"
+  ],
+  "30": [
+   "junkyard",
+   "junkyard_b",
+   "junkyard_c",
+   "garage",
+   "garage_b",
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith"
+  ],
+  "31": [
+   "night_castle",
+   "night_village",
+   "night_moonbats",
+   "night_wolfmoon",
+   "night_arena"
+  ],
+  "32": [
+   "garage",
+   "garage_b",
+   "junkyard_c",
+   "junkyard",
+   "junkyard_b",
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary",
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge"
+  ],
+  "33": [
+   "sawmill_yard",
+   "sawmill_yard_b",
+   "sawmill_yard_c",
+   "forest_clearing",
+   "forest_path",
+   "forest_campsite",
+   "forest_clearing_b",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge"
+  ],
+  "34": [
+   "cheese_cellar",
+   "dairy_farm",
+   "cheese_market",
+   "bakery_interior"
+  ],
+  "35": [
+   "cheese_cellar",
+   "cheese_market",
+   "dairy_farm",
+   "bakery_interior"
+  ],
+  "36": [
+   "cheese_cellar",
+   "cheese_market",
+   "dairy_farm",
+   "bakery_interior"
+  ],
+  "37": [
+   "forest_clearing",
+   "forest_path",
+   "forest_campsite",
+   "forest_clearing_b",
+   "sawmill_yard",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary"
+  ],
+  "38": [
+   "forest_clearing",
+   "forest_path",
+   "forest_campsite",
+   "forest_clearing_b",
+   "sawmill_yard",
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary"
+  ],
+  "39": [
+   "bakery_interior",
+   "cheese_market",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "40": [
+   "junkyard",
+   "junkyard_b",
+   "junkyard_c",
+   "garage",
+   "garage_b",
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge"
+  ],
+  "41": [
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster"
+  ],
+  "42": [
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster"
+  ],
+  "43": [
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster"
+  ],
+  "44": [
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "45": [
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "46": [
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "47": [
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary"
+  ],
+  "48": [
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary"
+  ],
+  "49": [
+   "mill_valley",
+   "mill_pond",
+   "mill_wheat",
+   "mill_loft",
+   "mill_granary"
+  ],
+  "50": [
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire"
+  ],
+  "51": [
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire"
+  ],
+  "52": [
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire"
+  ],
+  "53": [
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge"
+  ],
+  "54": [
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge"
+  ],
+  "55": [
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge"
+  ],
+  "56": [
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace"
+  ],
+  "57": [
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace"
+  ],
+  "58": [
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace"
+  ],
+  "59": [
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith"
+  ],
+  "60": [
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith"
+  ],
+  "61": [
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith"
+  ],
+  "62": [
+   "orchard",
+   "forest_clearing",
+   "fruit_stall"
+  ],
+  "63": [
+   "dairy_farm",
+   "bakery_interior",
+   "cheese_market"
+  ],
+  "64": [
+   "cheese_cellar",
+   "carnival_workshop",
+   "forest_campsite"
+  ],
+  "65": [
+   "carnival_workshop",
+   "orchard",
+   "fruit_stall",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop",
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith"
+  ],
+  "66": [
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith",
+   "night_castle",
+   "night_village",
+   "night_moonbats",
+   "night_wolfmoon",
+   "night_arena"
+  ],
+  "67": [
+   "bakery_interior",
+   "orchard",
+   "dairy_farm",
+   "cheese_market",
+   "cheese_cellar",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "68": [
+   "bakery_interior",
+   "cheese_market",
+   "dairy_farm",
+   "cheese_cellar",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "69": [
+   "orchard",
+   "fruit_stall",
+   "carnival_workshop"
+  ],
+  "70": [
+   "orchard",
+   "fruit_stall",
+   "carnival_workshop"
+  ],
+  "71": [
+   "bakery_interior",
+   "orchard",
+   "dairy_farm",
+   "cheese_market",
+   "cheese_cellar",
+   "carnival_gate",
+   "carnival_tent",
+   "carnival_ferris",
+   "carnival_midway",
+   "carnival_bigtop"
+  ],
+  "72": [
+   "harbor_dock",
+   "harbor_quay",
+   "harbor_market",
+   "harbor_lighthouse",
+   "harbor_harbormaster",
+   "clockwork_gate",
+   "clockwork_hall",
+   "clockwork_gearworks",
+   "clockwork_pendulum",
+   "clockwork_spire",
+   "forge_gate",
+   "forge_anvil",
+   "forge_bellows",
+   "forge_molten",
+   "forge_great_forge",
+   "ice_glacier",
+   "ice_lake",
+   "ice_cave",
+   "ice_aurora",
+   "ice_palace",
+   "observatory_hill",
+   "observatory_library",
+   "observatory_dome",
+   "observatory_orrery",
+   "observatory_zenith",
+   "night_castle",
+   "night_village",
+   "night_moonbats",
+   "night_wolfmoon",
+   "night_arena"
+  ]
+ },
+ "scenes": {
+  "0": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "forest_clearing",
+    "wheels": [
+     0,
+     26,
+     15,
+     37
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "forest_path",
+    "wheels": [
+     26,
+     37,
+     16,
+     38
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "forest_campsite",
+    "wheels": [
+     15,
+     16,
+     26,
+     38
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "forest_clearing_b",
+    "wheels": [
+     15,
+     16,
+     26,
+     37,
+     38
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "sawmill_yard",
+    "wheels": [
+     11,
+     33,
+     0,
+     26
+    ]
+   }
+  ],
+  "1": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "bakery_interior",
+    "wheels": [
+     3,
+     28,
+     9,
+     20,
+     10
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "dairy_farm",
+    "wheels": [
+     2,
+     27,
+     12,
+     34
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "cheese_market",
+    "wheels": [
+     13,
+     35,
+     14,
+     36,
+     12,
+     34
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "cheese_cellar",
+    "wheels": [
+     2,
+     12,
+     13,
+     14,
+     27
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "cheese_cellar",
+    "wheels": [
+     27,
+     2,
+     12,
+     34
+    ]
+   }
+  ],
+  "2": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "orchard",
+    "wheels": [
+     4,
+     29,
+     17,
+     18
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "fruit_stall",
+    "wheels": [
+     17,
+     18,
+     4,
+     29
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "carnival_workshop",
+    "wheels": [
+     1,
+     24,
+     25
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "orchard",
+    "wheels": [
+     4,
+     29,
+     17,
+     18,
+     1
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "fruit_stall",
+    "wheels": [
+     29,
+     4,
+     17,
+     18
+    ]
+   }
+  ],
+  "3": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "junkyard",
+    "wheels": [
+     5,
+     21,
+     23,
+     30
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "garage",
+    "wheels": [
+     8,
+     32,
+     40,
+     30
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "junkyard_c",
+    "wheels": [
+     5,
+     23,
+     21,
+     40,
+     30
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "garage_b",
+    "wheels": [
+     8,
+     32,
+     40,
+     21
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "junkyard_b",
+    "wheels": [
+     30,
+     5,
+     23,
+     21
+    ]
+   }
+  ],
+  "4": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "night_castle",
+    "wheels": [
+     7,
+     6,
+     22,
+     31
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "night_village",
+    "wheels": [
+     6,
+     22,
+     31
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "night_moonbats",
+    "wheels": [
+     7,
+     22,
+     6,
+     31
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "night_wolfmoon",
+    "wheels": [
+     6,
+     31,
+     22,
+     7
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "night_arena",
+    "wheels": [
+     31,
+     6,
+     22,
+     7
+    ]
+   }
+  ],
+  "5": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "harbor_dock",
+    "wheels": [
+     41,
+     42,
+     43,
+     5
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "harbor_quay",
+    "wheels": [
+     42,
+     41,
+     25,
+     23
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "harbor_market",
+    "wheels": [
+     41,
+     23,
+     5,
+     21
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "harbor_lighthouse",
+    "wheels": [
+     42,
+     25,
+     43,
+     22
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "harbor_harbormaster",
+    "wheels": [
+     43,
+     41,
+     42,
+     25
+    ]
+   }
+  ],
+  "6": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "carnival_gate",
+    "wheels": [
+     44,
+     45,
+     1,
+     24
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "carnival_tent",
+    "wheels": [
+     45,
+     10,
+     19,
+     39
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "carnival_ferris",
+    "wheels": [
+     44,
+     45,
+     1,
+     9
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "carnival_midway",
+    "wheels": [
+     45,
+     44,
+     20,
+     10
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "carnival_bigtop",
+    "wheels": [
+     46,
+     44,
+     45,
+     24
+    ]
+   }
+  ],
+  "7": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "mill_valley",
+    "wheels": [
+     47,
+     48,
+     0,
+     26
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "mill_pond",
+    "wheels": [
+     48,
+     47,
+     15,
+     37
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "mill_wheat",
+    "wheels": [
+     48,
+     47,
+     16,
+     38
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "mill_loft",
+    "wheels": [
+     47,
+     11,
+     8,
+     26
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "mill_granary",
+    "wheels": [
+     49,
+     47,
+     48,
+     11
+    ]
+   }
+  ],
+  "8": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "clockwork_gate",
+    "wheels": [
+     50,
+     51,
+     7,
+     8
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "clockwork_hall",
+    "wheels": [
+     51,
+     50,
+     30,
+     6
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "clockwork_gearworks",
+    "wheels": [
+     50,
+     51,
+     32,
+     22
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "clockwork_pendulum",
+    "wheels": [
+     51,
+     50,
+     24,
+     30
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "clockwork_spire",
+    "wheels": [
+     52,
+     50,
+     51,
+     7
+    ]
+   }
+  ],
+  "9": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "forge_gate",
+    "wheels": [
+     53,
+     54,
+     5,
+     21
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "forge_anvil",
+    "wheels": [
+     54,
+     53,
+     30,
+     33
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "forge_bellows",
+    "wheels": [
+     53,
+     54,
+     8,
+     32
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "forge_molten",
+    "wheels": [
+     54,
+     53,
+     22,
+     40
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "forge_great_forge",
+    "wheels": [
+     55,
+     53,
+     54,
+     30
+    ]
+   }
+  ],
+  "10": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "ice_glacier",
+    "wheels": [
+     56,
+     57,
+     6,
+     23
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "ice_lake",
+    "wheels": [
+     57,
+     56,
+     25,
+     6
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "ice_cave",
+    "wheels": [
+     56,
+     57,
+     22,
+     24
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "ice_aurora",
+    "wheels": [
+     57,
+     56,
+     1,
+     25
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "ice_palace",
+    "wheels": [
+     58,
+     56,
+     57,
+     6
+    ]
+   }
+  ],
+  "11": [
+   {
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bg": "observatory_hill",
+    "wheels": [
+     59,
+     60,
+     7,
+     8
+    ]
+   },
+   {
+    "levels": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "bg": "observatory_library",
+    "wheels": [
+     60,
+     59,
+     30,
+     1
+    ]
+   },
+   {
+    "levels": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "bg": "observatory_dome",
+    "wheels": [
+     59,
+     60,
+     24,
+     6
+    ]
+   },
+   {
+    "levels": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "bg": "observatory_orrery",
+    "wheels": [
+     60,
+     59,
+     22,
+     7
+    ]
+   },
+   {
+    "levels": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "bg": "observatory_zenith",
+    "wheels": [
+     61,
+     59,
+     60,
+     8
+    ]
+   }
+  ]
+ },
+ "achievements": [
+  {
+   "id": "first_pin",
+   "stat": "pins",
+   "target": 1,
+   "reward": 10,
+   "en": "First Pin",
+   "ro": "Prima fixare"
+  },
+  {
+   "id": "pin_50",
+   "stat": "pins",
+   "target": 50,
+   "reward": 20,
+   "en": "Knife Collector",
+   "ro": "Colecționar de cuțite"
+  },
+  {
+   "id": "pin_250",
+   "stat": "pins",
+   "target": 250,
+   "reward": 50,
+   "en": "Sharpshooter",
+   "ro": "Lunetist"
+  },
+  {
+   "id": "pin_1000",
+   "stat": "pins",
+   "target": 1000,
+   "reward": 150,
+   "en": "Legend",
+   "ro": "Legendă"
+  },
+  {
+   "id": "apples_100",
+   "stat": "apples",
+   "target": 100,
+   "reward": 30,
+   "en": "Apple Picker",
+   "ro": "Culegător de mere"
+  },
+  {
+   "id": "apples_500",
+   "stat": "apples",
+   "target": 500,
+   "reward": 80,
+   "en": "Apple Tycoon",
+   "ro": "Magnat al merelor"
+  },
+  {
+   "id": "golden_10",
+   "stat": "golden",
+   "target": 10,
+   "reward": 40,
+   "en": "Gold Rush",
+   "ro": "Febra aurului"
+  },
+  {
+   "id": "waves_25",
+   "stat": "waves",
+   "target": 25,
+   "reward": 30,
+   "en": "Wheel Breaker",
+   "ro": "Spărgător de roți"
+  },
+  {
+   "id": "waves_100",
+   "stat": "waves",
+   "target": 100,
+   "reward": 100,
+   "en": "Demolition",
+   "ro": "Demolare"
+  },
+  {
+   "id": "first_clear",
+   "check": "levels",
+   "target": 1,
+   "reward": 20,
+   "en": "First Clear",
+   "ro": "Prima victorie"
+  },
+  {
+   "id": "three_stars",
+   "check": "three_stars",
+   "target": 1,
+   "reward": 30,
+   "en": "Perfectionist",
+   "ro": "Perfecționist"
+  },
+  {
+   "id": "stars_50",
+   "check": "three_stars",
+   "target": 10,
+   "reward": 90,
+   "en": "Star Hunter",
+   "ro": "Vânător de stele"
+  },
+  {
+   "id": "chapter_done",
+   "check": "chapters",
+   "target": 1,
+   "reward": 100,
+   "en": "Chapter Master",
+   "ro": "Maestru de capitol"
+  },
+  {
+   "id": "endless_50",
+   "check": "endless_best",
+   "target": 50,
+   "reward": 40,
+   "en": "Marathon",
+   "ro": "Maraton"
+  },
+  {
+   "id": "daily_7",
+   "check": "daily_streak",
+   "target": 7,
+   "reward": 60,
+   "en": "Regular",
+   "ro": "Fidel"
+  },
+  {
+   "id": "campaign_all",
+   "check": "levels",
+   "target": 240,
+   "reward": 300,
+   "en": "Champion",
+   "ro": "Campion"
+  },
+  {
+   "id": "campaign_half",
+   "check": "levels",
+   "target": 120,
+   "reward": 150,
+   "en": "Halfway There",
+   "ro": "La jumătatea drumului"
+  },
+  {
+   "id": "bosses_4",
+   "check": "bosses",
+   "target": 4,
+   "reward": 60,
+   "en": "Boss Breaker",
+   "ro": "Spărgător de boși"
+  },
+  {
+   "id": "bosses_12",
+   "check": "bosses",
+   "target": 12,
+   "reward": 200,
+   "en": "Boss Slayer",
+   "ro": "Ucigașul de boși"
+  }
+ ],
+ "missions": [
+  {
+   "type": "pins",
+   "target": 20,
+   "reward": 15,
+   "en": "Pin 20 knives",
+   "ro": "Fixează 20 de cuțite"
+  },
+  {
+   "type": "apples",
+   "target": 15,
+   "reward": 15,
+   "en": "Collect 15 apples",
+   "ro": "Colectează 15 mere"
+  },
+  {
+   "type": "waves",
+   "target": 6,
+   "reward": 20,
+   "en": "Break 6 wheels",
+   "ro": "Sparge 6 roți"
+  },
+  {
+   "type": "golden",
+   "target": 2,
+   "reward": 20,
+   "en": "Collect 2 golden apples",
+   "ro": "Colectează 2 mere aurii"
+  },
+  {
+   "type": "plays",
+   "target": 4,
+   "reward": 15,
+   "en": "Play 4 runs",
+   "ro": "Joacă 4 runde"
+  },
+  {
+   "type": "pins_big",
+   "stat_type": "pins",
+   "target": 40,
+   "reward": 25,
+   "en": "Pin 40 knives",
+   "ro": "Fixează 40 de cuțite"
+  },
+  {
+   "type": "apples_big",
+   "stat_type": "apples",
+   "target": 30,
+   "reward": 25,
+   "en": "Collect 30 apples",
+   "ro": "Colectează 30 de mere"
+  },
+  {
+   "type": "waves_big",
+   "stat_type": "waves",
+   "target": 10,
+   "reward": 30,
+   "en": "Break 10 wheels",
+   "ro": "Sparge 10 roți"
+  }
+ ],
+ "missions_weekly": [
+  {
+   "type": "pins_weekly",
+   "stat_type": "pins",
+   "target": 100,
+   "reward": 70,
+   "en": "Pin 100 knives",
+   "ro": "Fixează 100 de cuțite"
+  },
+  {
+   "type": "apples_weekly",
+   "stat_type": "apples",
+   "target": 80,
+   "reward": 70,
+   "en": "Collect 80 apples",
+   "ro": "Colectează 80 de mere"
+  },
+  {
+   "type": "waves_weekly",
+   "stat_type": "waves",
+   "target": 30,
+   "reward": 80,
+   "en": "Break 30 wheels",
+   "ro": "Sparge 30 de roți"
+  },
+  {
+   "type": "golden_weekly",
+   "stat_type": "golden",
+   "target": 6,
+   "reward": 70,
+   "en": "Collect 6 golden apples",
+   "ro": "Colectează 6 mere aurii"
+  },
+  {
+   "type": "plays_weekly",
+   "stat_type": "plays",
+   "target": 15,
+   "reward": 60,
+   "en": "Play 15 runs",
+   "ro": "Joacă 15 runde"
+  }
+ ],
+ "season": {
+  "name_en": "Forest Season",
+  "name_ro": "Sezonul Padurii",
+  "days": 28,
+  "tiers": [
+   {
+    "xp": 100,
+    "kind": "apples",
+    "amount": 30
+   },
+   {
+    "xp": 200,
+    "kind": "pu",
+    "pu": "slow",
+    "amount": 1
+   },
+   {
+    "xp": 300,
+    "kind": "apples",
+    "amount": 50
+   },
+   {
+    "xp": 450,
+    "kind": "pu",
+    "pu": "freeze",
+    "amount": 1
+   },
+   {
+    "xp": 600,
+    "kind": "knife",
+    "item": 14,
+    "amount": 1
+   },
+   {
+    "xp": 750,
+    "kind": "apples",
+    "amount": 60
+   },
+   {
+    "xp": 900,
+    "kind": "pu",
+    "pu": "magnet",
+    "amount": 1
+   },
+   {
+    "xp": 1050,
+    "kind": "pu",
+    "pu": "shield",
+    "amount": 1
+   },
+   {
+    "xp": 1200,
+    "kind": "apples",
+    "amount": 80
+   },
+   {
+    "xp": 1400,
+    "kind": "wheel",
+    "item": 35,
+    "amount": 1
+   },
+   {
+    "xp": 1600,
+    "kind": "pu",
+    "pu": "second",
+    "amount": 1
+   },
+   {
+    "xp": 1800,
+    "kind": "apples",
+    "amount": 80
+   },
+   {
+    "xp": 2000,
+    "kind": "pu",
+    "pu": "freeze",
+    "amount": 2
+   },
+   {
+    "xp": 2250,
+    "kind": "apples",
+    "amount": 100
+   },
+   {
+    "xp": 2500,
+    "kind": "scene",
+    "item": 13,
+    "amount": 1
+   },
+   {
+    "xp": 2750,
+    "kind": "pu",
+    "pu": "magnet",
+    "amount": 2
+   },
+   {
+    "xp": 3000,
+    "kind": "apples",
+    "amount": 120
+   },
+   {
+    "xp": 3300,
+    "kind": "pu",
+    "pu": "shield",
+    "amount": 2
+   },
+   {
+    "xp": 3600,
+    "kind": "apples",
+    "amount": 150
+   },
+   {
+    "xp": 4000,
+    "kind": "apples",
+    "amount": 300
+   }
+  ]
+ },
+ "spin": [
+  {
+   "kind": "apples",
+   "amount": 15,
+   "weight": 30
+  },
+  {
+   "kind": "apples",
+   "amount": 25,
+   "weight": 25
+  },
+  {
+   "kind": "apples",
+   "amount": 40,
+   "weight": 15
+  },
+  {
+   "kind": "apples",
+   "amount": 75,
+   "weight": 5
+  },
+  {
+   "kind": "pu",
+   "pu": "slow",
+   "amount": 1,
+   "weight": 8
+  },
+  {
+   "kind": "pu",
+   "pu": "magnet",
+   "amount": 1,
+   "weight": 7
+  },
+  {
+   "kind": "pu",
+   "pu": "freeze",
+   "amount": 1,
+   "weight": 6
+  },
+  {
+   "kind": "pu",
+   "pu": "shield",
+   "amount": 1,
+   "weight": 3
+  },
+  {
+   "kind": "pu",
+   "pu": "second",
+   "amount": 1,
+   "weight": 1
+  }
+ ],
+ "star_chests": [
+  {
+   "stars": 30,
+   "apples": 80,
+   "pu": "freeze",
+   "pu_amount": 1
+  },
+  {
+   "stars": 60,
+   "apples": 120,
+   "pu": "magnet",
+   "pu_amount": 2
+  },
+  {
+   "stars": 90,
+   "apples": 160,
+   "pu": "second",
+   "pu_amount": 1
+  },
+  {
+   "stars": 120,
+   "apples": 220,
+   "pu": "shield",
+   "pu_amount": 2
+  },
+  {
+   "stars": 150,
+   "apples": 400,
+   "pu": "freeze",
+   "pu_amount": 3
+  },
+  {
+   "stars": 180,
+   "apples": 120,
+   "pu": "magnet",
+   "pu_amount": 2
+  },
+  {
+   "stars": 240,
+   "apples": 140,
+   "pu": "freeze",
+   "pu_amount": 2
+  },
+  {
+   "stars": 300,
+   "apples": 160,
+   "pu": "shield",
+   "pu_amount": 2
+  },
+  {
+   "stars": 360,
+   "apples": 180,
+   "pu": "second",
+   "pu_amount": 1
+  },
+  {
+   "stars": 420,
+   "apples": 200,
+   "pu": "magnet",
+   "pu_amount": 2
+  },
+  {
+   "stars": 480,
+   "apples": 220,
+   "pu": "freeze",
+   "pu_amount": 2
+  },
+  {
+   "stars": 540,
+   "apples": 250,
+   "pu": "shield",
+   "pu_amount": 3
+  },
+  {
+   "stars": 600,
+   "apples": 280,
+   "pu": "second",
+   "pu_amount": 2
+  },
+  {
+   "stars": 660,
+   "apples": 320,
+   "pu": "freeze",
+   "pu_amount": 3
+  },
+  {
+   "stars": 720,
+   "apples": 500,
+   "pu": "second",
+   "pu_amount": 2
+  }
+ ],
+ "knife_traits": {
+  "2": {
+   "perk": "combo_plus",
+   "trail": [
+    0.45,
+    0.9,
+    1
+   ]
+  },
+  "3": {
+   "perk": "slow_plus",
+   "trail": [
+    1,
+    0.8,
+    0.55
+   ]
+  },
+  "5": {
+   "perk": "golden_plus",
+   "trail": [
+    1,
+    0.86,
+    0.4
+   ]
+  },
+  "8": {
+   "perk": "magnet_plus",
+   "trail": [
+    0.8,
+    0.55,
+    1
+   ]
+  },
+  "12": {
+   "perk": "freeze_plus",
+   "trail": [
+    0.6,
+    0.9,
+    1
+   ]
+  },
+  "17": {
+   "perk": "combo_plus",
+   "trail": [
+    1,
+    0.75,
+    0.35
+   ]
+  },
+  "18": {
+   "perk": "combo_plus",
+   "trail": [
+    0.3,
+    1,
+    0.45
+   ]
+  },
+  "19": {
+   "perk": "golden_plus",
+   "trail": [
+    1,
+    0.82,
+    0.25
+   ]
+  },
+  "20": {
+   "perk": "magnet_plus",
+   "trail": [
+    1,
+    0.3,
+    0.42
+   ]
+  },
+  "21": {
+   "perk": "slow_plus",
+   "trail": [
+    1,
+    0.42,
+    0.1
+   ]
+  },
+  "22": {
+   "perk": "freeze_plus",
+   "trail": [
+    0.6,
+    0.35,
+    1
+   ]
+  },
+  "23": {
+   "perk": "magnet_plus",
+   "trail": [
+    0.15,
+    0.92,
+    0.95
+   ]
+  },
+  "24": {
+   "perk": "combo_plus",
+   "trail": [
+    1,
+    0.2,
+    0.5
+   ]
+  },
+  "25": {
+   "perk": "golden_plus",
+   "trail": [
+    1,
+    0.8,
+    0.32
+   ]
+  },
+  "26": {
+   "perk": "slow_plus",
+   "trail": [
+    0.25,
+    0.55,
+    1
+   ]
+  },
+  "27": {
+   "perk": "combo_plus",
+   "trail": [
+    1,
+    0.3,
+    0.06
+   ]
+  },
+  "28": {
+   "perk": "freeze_plus",
+   "trail": [
+    0.55,
+    0.9,
+    1
+   ]
+  },
+  "29": {
+   "perk": "magnet_plus",
+   "trail": [
+    0.7,
+    0.82,
+    1
+   ]
+  },
+  "30": {
+   "perk": "golden_plus",
+   "trail": [
+    1,
+    0.45,
+    0.15
+   ]
+  },
+  "31": {
+   "perk": "freeze_plus",
+   "trail": [
+    0.55,
+    0.9,
+    1
+   ]
+  },
+  "32": {
+   "perk": "golden_plus",
+   "trail": [
+    1,
+    0.8,
+    0.3
+   ]
+  },
+  "33": {
+   "perk": "combo_plus",
+   "trail": [
+    0.2,
+    0.92,
+    1
+   ]
+  },
+  "34": {
+   "trail": [
+    0.85,
+    0.9,
+    1
+   ],
+   "perk": "slow_plus"
+  },
+  "35": {
+   "perk": "combo_plus",
+   "trail": [
+    0.3,
+    0.95,
+    0.45
+   ]
+  },
+  "36": {
+   "perk": "golden_plus",
+   "trail": [
+    1,
+    0.86,
+    0.32
+   ]
+  },
+  "37": {
+   "perk": "magnet_plus",
+   "trail": [
+    1,
+    0.62,
+    0.2
+   ]
+  },
+  "38": {
+   "perk": "slow_plus",
+   "trail": [
+    1,
+    0.45,
+    0.15
+   ]
+  },
+  "39": {
+   "perk": "freeze_plus",
+   "trail": [
+    0.7,
+    0.5,
+    1
+   ]
+  },
+  "40": {
+   "perk": "magnet_plus",
+   "trail": [
+    0.2,
+    0.85,
+    0.95
+   ]
+  },
+  "41": {
+   "perk": "combo_plus",
+   "trail": [
+    1,
+    0.25,
+    0.4
+   ]
+  },
+  "42": {
+   "perk": "golden_plus",
+   "trail": [
+    1,
+    0.82,
+    0.3
+   ]
+  },
+  "43": {
+   "perk": "slow_plus",
+   "trail": [
+    0.4,
+    0.65,
+    1
+   ]
+  },
+  "44": {
+   "perk": "golden_plus",
+   "trail": [
+    1,
+    0.4,
+    0.08
+   ]
+  },
+  "45": {
+   "perk": "freeze_plus",
+   "trail": [
+    0.6,
+    0.92,
+    1
+   ]
+  },
+  "46": {
+   "perk": "magnet_plus",
+   "trail": [
+    0.6,
+    0.75,
+    1
+   ]
+  }
+ },
+ "wheel_materials": [
+  "wood",
+  "rubber",
+  "cheese",
+  "baked",
+  "fruit",
+  "rubber",
+  "metal",
+  "metal",
+  "metal",
+  "baked",
+  "baked",
+  "metal",
+  "cheese",
+  "cheese",
+  "cheese",
+  "wood",
+  "wood",
+  "fruit",
+  "fruit",
+  "baked",
+  "baked",
+  "rubber",
+  "metal",
+  "rubber",
+  "wood",
+  "rubber",
+  "wood",
+  "cheese",
+  "baked",
+  "fruit",
+  "metal",
+  "wood",
+  "metal",
+  "metal",
+  "cheese",
+  "cheese",
+  "cheese",
+  "wood",
+  "wood",
+  "baked",
+  "metal",
+  "wood",
+  "rubber",
+  "metal",
+  "wood",
+  "baked",
+  "baked",
+  "metal",
+  "wood",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "metal",
+  "wood",
+  "baked",
+  "metal",
+  "rubber",
+  "metal",
+  "baked",
+  "baked",
+  "fruit",
+  "fruit",
+  "baked",
+  "metal"
+ ],
+ "events": [
+  {
+   "id": "harvest",
+   "mod": "extra_apples",
+   "target": 15,
+   "reward": 60,
+   "en": "Harvest Festival",
+   "ro": "Sarbatoarea Recoltei",
+   "desc_en": "+1 apple on every wheel - break 15 wheels for +60 apples",
+   "desc_ro": "+1 mar pe fiecare roata - sparge 15 roti pentru +60 mere"
+  },
+  {
+   "id": "golden_hour",
+   "mod": "golden_x2",
+   "target": 12,
+   "reward": 60,
+   "en": "Golden Hour",
+   "ro": "Ora de Aur",
+   "desc_en": "Golden apples are worth x2 - break 12 wheels for +60 apples",
+   "desc_ro": "Merele aurii valoreaza x2 - sparge 12 roti pentru +60 mere"
+  },
+  {
+   "id": "combo_carnival",
+   "mod": "combo_fest",
+   "target": 15,
+   "reward": 70,
+   "en": "Combo Carnival",
+   "ro": "Carnavalul Combo",
+   "desc_en": "Combo bonuses x2 - break 15 wheels for +70 apples",
+   "desc_ro": "Bonusurile combo x2 - sparge 15 roti pentru +70 mere"
+  },
+  {
+   "id": "moonlight_rush",
+   "mod": "golden_x2",
+   "target": 20,
+   "reward": 80,
+   "en": "Moonlight Rush",
+   "ro": "Goana la Lumina Lunii",
+   "desc_en": "Golden apples x2 - break 20 wheels for +80 apples",
+   "desc_ro": "Mere aurii x2 - sparge 20 de roti pentru +80 mere"
+  },
+  {
+   "id": "wheel_frenzy",
+   "mod": "extra_apples",
+   "target": 20,
+   "reward": 80,
+   "en": "Wheel Frenzy",
+   "ro": "Febra Rotilor",
+   "desc_en": "+1 apple on every wheel - break 20 wheels for +80 apples",
+   "desc_ro": "+1 mar pe fiecare roata - sparge 20 de roti pentru +80 mere"
+  }
+ ],
+ "leagues": [
+  {
+   "id": "bronze",
+   "min": 0,
+   "en": "Bronze",
+   "ro": "Bronz"
+  },
+  {
+   "id": "silver",
+   "min": 40,
+   "en": "Silver",
+   "ro": "Argint"
+  },
+  {
+   "id": "gold",
+   "min": 70,
+   "en": "Gold",
+   "ro": "Aur"
+  },
+  {
+   "id": "diamond",
+   "min": 95,
+   "en": "Diamond",
+   "ro": "Diamant"
+  }
+ ],
+ "titles": [
+  {
+   "id": "rookie",
+   "kind": "levels",
+   "need": 1,
+   "en": "Rookie",
+   "ro": "Incepator"
+  },
+  {
+   "id": "breaker",
+   "kind": "waves",
+   "need": 50,
+   "en": "Wheel Breaker",
+   "ro": "Spargator de roti"
+  },
+  {
+   "id": "combo_master",
+   "kind": "combo",
+   "need": 20,
+   "en": "Combo Master",
+   "ro": "Maestru al combo-ului"
+  },
+  {
+   "id": "collector",
+   "kind": "items",
+   "need": 15,
+   "en": "Collector",
+   "ro": "Colectionar"
+  },
+  {
+   "id": "boss_hunter",
+   "kind": "bosses",
+   "need": 6,
+   "en": "Boss Hunter",
+   "ro": "Vânător de Boși"
+  },
+  {
+   "id": "endless_ace",
+   "kind": "endless",
+   "need": 300,
+   "en": "Endless Ace",
+   "ro": "As al Infinitului"
+  },
+  {
+   "id": "boss_slayer",
+   "kind": "bosses",
+   "need": 12,
+   "en": "Boss Slayer",
+   "ro": "Ucigașul de Boși"
+  },
+  {
+   "id": "legend",
+   "kind": "levels",
+   "need": 50,
+   "en": "Knife Legend",
+   "ro": "Legenda Cutitului"
+  }
+ ],
+ "products": {
+  "apples_500": {
+   "kind": "consumable",
+   "apples": 500,
+   "play_id": "apples_500",
+   "en": "500 Apples",
+   "ro": "500 mere"
+  },
+  "apples_1200": {
+   "kind": "consumable",
+   "apples": 1200,
+   "play_id": "apples_1200",
+   "en": "1,200 Apples",
+   "ro": "1.200 mere"
+  },
+  "starter_pack": {
+   "kind": "nonconsumable",
+   "apples": 300,
+   "play_id": "starter_pack",
+   "en": "Starter Pack",
+   "ro": "Pachet de start"
+  },
+  "neon_trails": {
+   "kind": "nonconsumable",
+   "apples": 0,
+   "play_id": "neon_trails",
+   "en": "Neon Trails",
+   "ro": "Urme Neon",
+   "desc_en": "Every knife leaves a glowing neon-cyan trail",
+   "desc_ro": "Fiecare cuțit lasă o urmă neon cyan"
+  },
+  "golden_trails": {
+   "kind": "nonconsumable",
+   "apples": 0,
+   "play_id": "golden_trails",
+   "en": "Golden Trails",
+   "ro": "Urme Aurii",
+   "desc_en": "Every knife leaves a glowing golden trail",
+   "desc_ro": "Fiecare cuțit lasă o urmă aurie"
+  },
+  "apples_2600": {
+   "kind": "consumable",
+   "apples": 2600,
+   "play_id": "apples_2600",
+   "en": "2,600 Apples",
+   "ro": "2.600 mere"
+  },
+  "supporter_pack": {
+   "kind": "nonconsumable",
+   "apples": 150,
+   "play_id": "supporter_pack",
+   "en": "Supporter Pack",
+   "ro": "Pachet Supporter",
+   "grants": [
+    "golden_trails",
+    "neon_trails"
+   ],
+   "desc_en": "Both trail packs + 150 apples + Supporter title",
+   "desc_ro": "Ambele pachete de urme + 150 mere + titlul Supporter"
+  }
+ }
+}
